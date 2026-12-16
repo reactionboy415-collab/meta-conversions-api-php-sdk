@@ -45,6 +45,6 @@ final class InvalidArgumentExceptionTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         $this->expectExceptionMessage('Expected a string. Got: integer');
 
-        Assert::string(123);
+        Assert::string(json_decode('123'));
     }
 }
